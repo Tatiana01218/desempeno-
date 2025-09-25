@@ -1,0 +1,13 @@
+
+import pandas as pd
+
+
+datos = {
+    'Nombre': ['Carlos', 'María', 'Luis', 'Ana', 'José', 'Elena', 'Pedro', 'Lucía'],
+    'Profesión': ['Ingeniero', 'Doctora', 'Abogado', 'Diseñadora', 'Profesor', 'Arquitecta', 'Chef', 'Periodista'],
+    'País': ['México', 'España', 'Colombia', 'Argentina', 'Perú', 'Chile', 'Uruguay', 'Venezuela']
+}
+
+df_personas = pd.DataFrame(datos)
+print(df_personas)
+
